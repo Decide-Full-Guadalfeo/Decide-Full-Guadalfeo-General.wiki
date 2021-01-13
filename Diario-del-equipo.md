@@ -48,11 +48,25 @@
   * Acuerdo 2020-02-03: Acuerdo de los datos a ofrecer por la API de cada subsistema.
 
 ## **ACTA 2020-03**
-* Día: 5 de Enero de 2020
+* Día: 5 de Enero de 2021
 * Asistentes: Representantes de todos los grupos
 * Comentario general:
-  * Se han mostrado los avances que ah surgido a lo largo de las vacaciones. El modulo de autenticación ha realizado el login, logout y registro de los diferente usuarios. Cabina ha implementado el sistema de votación junto con la integración a otros módulos. Votación ha automatizado el proceso de votción y conteo. Visualización ha realizado la representación de todo lo que se requería  y se han añadidos los bots respectivos.
+  * Se han mostrado los avances que ha surgido a lo largo de las vacaciones. El modulo de autenticación ha realizado el login, logout y registro de los diferente usuarios. Cabina ha implementado el sistema de votación junto con la integración a otros módulos. Votación ha automatizado el proceso de votción y conteo. Visualización ha realizado la representación de todo lo que se requería  y se han añadidos los bots respectivos.
 * Acuerdos tomados:
   * Acuerdo 2020-03-01: Acuerdo para integrar el módulo de login al resto de modulos que lo requieran.
   * Acuerdo 2020-03-02: Acuerdo para que las preguntas los usuarios se pasan con el formato pregunta/id_usuario
   * Acuerdo 2020-03-03: Acuerdo para definir un estilo común de la aplicación cuando este toda implementada
+
+## **ACTA 2020-04**
+* Día: 13 de Enero de 2021
+* Asistentes: Representantes de todos los grupos
+* Comentario general:
+  * Se puesto al día a los equipos de las novedades de cada módulo.
+  * Se ha discutido la estrategia de mergeos e integración a seguir.
+  * Se ha discutido la estrategia de despliegue de la aplicación.
+  * Se ha propuesto una solución para un problema con la herramienta "Travis". 
+* Acuerdos tomados:
+  * Acuerdo 2020-04-01: Acuerdo para integrar secuencialmente los módulos en el orden: Votación, Cabina, Autentificación, Visualización. 
+  * Acuerdo 2020-04-02: Acuerdo para desplegar la aplicación desde el repositorio propio de cada módulo.
+  * Acuerdo 2020-04-03: Acuerdo para cambiar el dominio de "Travis" de ".com" a ".org" para arreglar la problemática de los créditos agotados.
+  
